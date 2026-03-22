@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+google-services.json
+google-service-info.plist
+
+*.keystore
+*.jks

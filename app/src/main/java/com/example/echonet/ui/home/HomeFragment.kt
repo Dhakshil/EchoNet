@@ -30,6 +30,8 @@ import androidx.fragment.app.Fragment
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Divider
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import com.example.echonet.ui.theme.AppColors
 import com.example.echonet.ui.theme.TopBar
 
@@ -56,7 +58,8 @@ fun HomeScreen() {
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(AppColors.backgroundSecondary),
+            .background(AppColors.backgroundSecondary)
+            .padding(bottom = 80.dp),
         verticalArrangement = Arrangement.spacedBy(0.dp),
     )
     {
@@ -66,13 +69,22 @@ fun HomeScreen() {
             thickness = 1.dp,
             modifier = Modifier.fillMaxWidth()
         )
-        GreetingCard()
-        ProgressCard()
-        StartMediatingButton(
-            onClick = {
 
-            }
-        )
+        // scrollable content
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(0.dp)
+        ) {
+            GreetingCard()
+            ProgressCard()
+            StartMediatingButton(
+                onClick = {
+
+                }
+            )
+        }
     }
 }
 
@@ -193,7 +205,7 @@ fun StartMediatingButton(onClick: () -> Unit) {
             .clip(RoundedCornerShape(50))
             .background(AppColors.cyanDark)
             .border(
-                width = 2.dp,
+                width = 1.dp,
                 brush = Brush.linearGradient(
                     colors =
                         listOf(AppColors.cyanLight, AppColors.purpleDark)

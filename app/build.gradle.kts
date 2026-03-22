@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -60,6 +61,7 @@ dependencies {
 
     // --- COMPOSE (new additions) ---
     implementation(platform("androidx.compose:compose-bom:2024.06.00"))
+    implementation("androidx.navigation:navigation-compose:2.8.9")
     // "bom" = Bill of Materials
     // it manages ALL compose library versions together
     // you don't need to specify versions individually after this
@@ -89,4 +91,9 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+
+
+    // Firebase dependencies
+    implementation(platform("com.google.firebase:firebase-bom:34.10.0"))
+//    implementation("com.google.firebase:firebase-analytics")
 }
