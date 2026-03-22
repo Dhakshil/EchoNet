@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Gradients -->
+    <color name="echo_purple">#7C3AED</color>
+    <color name="echo_purple_light">#A855F7</color>
+    <color name="echo_teal">#06B6D4</color>
+    <color name="echo_teal_light">#22D3EE</color>
+    <color name="echo_coral">#F43F5E</color>
+    <color name="echo_coral_light">#FB7185</color>
+    <color name="echo_amber">#F59E0B</color>
+
+    <!-- Background -->
+    <color name="bg_dark">#0F0F1A</color>
+    <color name="bg_card">#1A1A2E</color>
+    <color name="bg_card_light">#16213E</color>
+    <color name="bg_surface">#1E1E32</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0CC</color>
+    <color name="text_hint">#6B6B8A</color>
+
+    <!-- Nav Bar -->
+    <color name="nav_bg">#13131F</color>
+    <color name="nav_selected">#A855F7</color>
+    <color name="nav_unselected">#4A4A6A</color>
+
+    <!-- Utility -->
+    <color name="divider">#2A2A40</color>
+    <color name="ripple">#33A855F7</color>
+    <color name="transparent">#00000000</color>
+</resources>
